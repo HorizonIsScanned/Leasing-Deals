@@ -38,7 +38,7 @@
    "grund": "207 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:49:11.422Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-05T19:10:02.013Z",
   "gemeldetWert": 206.67,
   "verlauf": [
@@ -106,7 +106,7 @@
    "grund": "207 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-13T14:00:59.362Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-18T09:00:59.917Z",
   "gemeldetWert": 207.16,
   "detailGelesen": "2026-11-18T09:00:59.917Z",
@@ -182,7 +182,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-16T15:01:04.157Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-16T15:01:04.157Z",
   "gemeldetWert": 356.08,
   "detailGelesen": "2026-11-16T15:01:04.157Z",
@@ -311,7 +311,7 @@
    "grund": "265 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-05T19:10:02.013Z",
   "gemeldetWert": 265.25,
   "verlauf": [
@@ -368,7 +368,7 @@
    "grund": "255 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-05T19:10:02.013Z",
   "gemeldetWert": 214.28,
   "verlauf": [
@@ -436,7 +436,7 @@
    "grund": "255 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-05T19:10:02.013Z",
   "gemeldetWert": 214.29,
   "detailGelesen": "2026-11-11T11:14:23.101Z",
@@ -518,7 +518,7 @@
    "grund": "414 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-27T21:00:56.207Z",
   "gemeldetWert": 414,
   "detailGelesen": "2026-11-27T21:00:56.207Z",
@@ -600,7 +600,7 @@
    "grund": "257 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-26T08:01:03.762Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-26T08:01:03.762Z",
   "gemeldetWert": 256.67,
   "detailGelesen": "2026-11-26T08:01:03.762Z",
@@ -1079,7 +1079,7 @@
    "grund": "302 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-19T17:00:59.078Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-30T15:01:06.760Z",
@@ -1287,7 +1287,7 @@
    "grund": "268 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-11T09:26:19.787Z",
@@ -1817,6 +1817,70 @@
     "neu": "273.17 €"
    }
   ]
+ },
+ {
+  "id": "lm:13414445",
+  "quelle": "leasingmarkt",
+  "modell": "golf-gti",
+  "titel": "Volkswagen Golf GTI 2.0 TSI 265 PS) DSG*PANO*AHK*360°*HK*MATRIX*",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-golf/13414445?adVariant=41334936",
+  "kunden": "beide",
+  "zustand": "gebraucht",
+  "ps": 265,
+  "listenpreis": 55580,
+  "rateBrutto": 219,
+  "rateNetto": 184.03,
+  "laufzeit": 24,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.39,
+  "verfuegbarkeit": "Sofort",
+  "haendler": "Volkswagen Leasing",
+  "kosten": {
+   "anzahlung": 0,
+   "ueberfuehrung": null,
+   "zulassung": null,
+   "lieferungOptional": null
+  },
+  "ort": "63927 Bürgstadt",
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "pruefung": {
+   "datum": "2026-11-30T16:01:01.917Z",
+   "ok": false,
+   "hinweis": "Überführung auf der Seite „keine Angabe“",
+   "rate": 219
+  },
+  "bewertung": {
+   "effBrutto": 273.17,
+   "effNetto": 229.55,
+   "gkf": null,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 260,
+    "ist": 273.17,
+    "basis": "brutto"
+   },
+   "stufe": "gut",
+   "grund": "273 € brutto effektiv, Ziel privat 260 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "neu",
+    "neu": "273.17 €"
+   }
+  ],
+  "detailGelesen": "2026-11-30T16:01:01.917Z"
  },
  {
   "id": "lm:13368398",
@@ -2472,7 +2536,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": true,
    "hinweis": "stimmt mit der Angebotsseite überein",
    "rate": 216.58
@@ -2492,10 +2556,10 @@
    "grund": "258 € brutto effektiv, Ziel privat 300 € (nur Gewerbe)"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-05T19:10:02.013Z",
   "gemeldetWert": 216.78,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -2839,7 +2903,7 @@
    "grund": "292 € brutto effektiv, Ziel privat 300 € (nur Gewerbe)"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": "2026-11-05T19:10:02.013Z",
   "gemeldetWert": 244.99,
   "detailGelesen": null,
@@ -3908,7 +3972,7 @@
    "grund": "336 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-09T14:21:28.471Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -4068,7 +4132,7 @@
    "grund": "470 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-11T09:26:19.787Z",
@@ -4256,7 +4320,7 @@
    "grund": "337 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-26T14:00:59.367Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-26T14:00:59.367Z",
@@ -4318,7 +4382,7 @@
    "grund": "338 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -4389,7 +4453,7 @@
    "grund": "338 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-05T19:10:02.013Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-25T16:04:04.663Z",
@@ -4413,6 +4477,70 @@
     "neu": "338.16 €"
    }
   ]
+ },
+ {
+  "id": "lm:13033262",
+  "quelle": "leasingmarkt",
+  "modell": "cupra-leon",
+  "titel": "Cupra Leon Sportstourer 1.5 TSI LED SHZ ACC PDC",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/cupra-leon/13033262?adVariant=37757835",
+  "kunden": "beide",
+  "zustand": "gebraucht",
+  "ps": 150,
+  "listenpreis": 41296,
+  "rateBrutto": 199,
+  "rateNetto": 167.23,
+  "laufzeit": 48,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.48,
+  "verfuegbarkeit": "Sofort",
+  "haendler": "Volkswagen Bank GmbH / Gifhorner Str. 57 / 38112 Braunschweig",
+  "kosten": {
+   "anzahlung": 0,
+   "ueberfuehrung": null,
+   "zulassung": null,
+   "lieferungOptional": null
+  },
+  "ort": "13089 Berlin",
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "pruefung": {
+   "datum": "2026-11-30T16:01:01.917Z",
+   "ok": false,
+   "hinweis": "Überführung auf der Seite „keine Angabe“",
+   "rate": 199
+  },
+  "bewertung": {
+   "effBrutto": 226.08,
+   "effNetto": 189.99,
+   "gkf": null,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 200,
+    "ist": 226.08,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "226 € brutto effektiv, Ziel privat 200 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "neu",
+    "neu": "226.08 €"
+   }
+  ],
+  "detailGelesen": "2026-11-30T16:01:01.917Z"
  },
  {
   "id": "lm:13309246",
@@ -4446,7 +4574,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": false,
    "hinweis": "Überführung auf der Seite „keine Angabe“",
    "rate": 267.64
@@ -4466,10 +4594,10 @@
    "grund": "295 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-10T21:00:02.348Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -4807,7 +4935,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": false,
    "hinweis": "Überführung auf der Seite „keine Angabe“",
    "rate": 270.68
@@ -4827,10 +4955,10 @@
    "grund": "298 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-26T18:00:54.731Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -5510,7 +5638,7 @@
    "grund": "346 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-20T03:43:30.042Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-20T03:43:30.042Z",
@@ -5652,7 +5780,7 @@
    "grund": "266 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-27T17:01:05.939Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -6291,7 +6419,7 @@
   "veroeffentlicht": "2026-10-22T14:15:09.000000Z",
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": true,
    "hinweis": "stimmt mit der Angebotsseite überein",
    "rate": 272.51
@@ -6311,10 +6439,10 @@
    "grund": "304 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -6356,7 +6484,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": true,
    "hinweis": "stimmt mit der Angebotsseite überein",
    "rate": 255.66
@@ -6376,10 +6504,10 @@
    "grund": "304 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -6505,7 +6633,7 @@
    "grund": "234 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-18T19:01:17.858Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-18T19:01:17.858Z",
@@ -6813,7 +6941,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": false,
    "hinweis": "Überführung auf der Seite „keine Angabe“",
    "rate": 279.86
@@ -6833,10 +6961,10 @@
    "grund": "307 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-27T14:00:57.741Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -7305,7 +7433,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": false,
    "hinweis": "Überführung auf der Seite „keine Angabe“",
    "rate": 282.2
@@ -7325,10 +7453,10 @@
    "grund": "309 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T11:01:04.336Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -7598,7 +7726,7 @@
   "veroeffentlicht": null,
   "status": "aktiv",
   "pruefung": {
-   "datum": "2026-11-30T15:01:06.760Z",
+   "datum": "2026-11-30T16:01:01.917Z",
    "ok": false,
    "hinweis": "Überführung auf der Seite „keine Angabe“",
    "rate": 282.53
@@ -7618,10 +7746,10 @@
    "grund": "310 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
-  "detailGelesen": "2026-11-30T15:01:06.760Z",
+  "detailGelesen": "2026-11-30T16:01:01.917Z",
   "korrigiert": null,
   "verlauf": [
    {
@@ -7695,7 +7823,7 @@
    "grund": "310 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-23T16:01:09.489Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": "2026-11-29T19:01:01.607Z",
@@ -8329,7 +8457,7 @@
    "grund": "314 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -8510,7 +8638,7 @@
    "grund": "315 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -8615,7 +8743,7 @@
    "grund": "509 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -8780,7 +8908,7 @@
    "grund": "365 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-25T14:01:05.203Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -8835,7 +8963,7 @@
    "grund": "316 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-10T21:00:02.348Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -9007,7 +9135,7 @@
    "grund": "316 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -9437,7 +9565,7 @@
    "grund": "317 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -9498,7 +9626,7 @@
    "grund": "317 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -9583,7 +9711,7 @@
    "grund": "318 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -9976,7 +10104,7 @@
    "grund": "320 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -10037,7 +10165,7 @@
    "grund": "320 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-07T17:51:31.494Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -10110,7 +10238,7 @@
    "grund": "321 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-25T18:00:56.282Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -10421,7 +10549,7 @@
    "grund": "322 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -11134,7 +11262,7 @@
    "grund": "324 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-13T10:00:58.419Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -11268,7 +11396,7 @@
    "grund": "325 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-25T18:00:56.282Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -11323,7 +11451,7 @@
    "grund": "288 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-12T10:00:57.948Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -11378,7 +11506,7 @@
    "grund": "526 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -12256,7 +12384,7 @@
    "grund": "331 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -12317,7 +12445,7 @@
    "grund": "332 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -12770,7 +12898,7 @@
    "grund": "334 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T16:01:00.772Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -12825,7 +12953,7 @@
    "grund": "335 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-26T18:00:54.731Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -13315,7 +13443,7 @@
    "grund": "541 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-16T12:00:59.333Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -13422,7 +13550,7 @@
    "grund": "335 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-13T22:00:59.210Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -13477,7 +13605,7 @@
    "grund": "387 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-25T10:01:05.787Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -13647,7 +13775,7 @@
    "grund": "336 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-21T17:00:58.451Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -13702,7 +13830,7 @@
    "grund": "337 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T11:01:04.336Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -13868,7 +13996,7 @@
    "grund": "337 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T10:01:08.201Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -14249,7 +14377,7 @@
    "grund": "340 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-12T10:00:57.948Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -14653,7 +14781,7 @@
    "grund": "341 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-11T09:26:19.787Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -15150,7 +15278,7 @@
    "grund": "343 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-19T11:01:07.512Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -15321,7 +15449,7 @@
    "grund": "345 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-08T12:12:08.702Z",
-  "zuletztGesehen": "2026-11-27T18:00:55.295Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -15697,7 +15825,7 @@
    "grund": "306 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-07T00:19:57.869Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -15984,7 +16112,7 @@
    "grund": "347 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T10:01:08.201Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16089,7 +16217,7 @@
    "grund": "347 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-24T15:01:10.365Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16205,7 +16333,7 @@
    "grund": "561 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-16T13:00:59.081Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16260,7 +16388,7 @@
    "grund": "308 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T19:10:02.013Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16603,7 +16731,7 @@
    "grund": "350 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-14T12:01:02.092Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16830,7 +16958,7 @@
    "grund": "350 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-19T17:00:59.078Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16935,7 +17063,7 @@
    "grund": "351 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-25T17:01:02.177Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -16996,7 +17124,7 @@
    "grund": "351 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-25T22:00:57.632Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -17230,7 +17358,7 @@
    "grund": "311 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -17291,7 +17419,7 @@
    "grund": "311 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -17531,7 +17659,7 @@
    "grund": "312 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-28T07:00:57.782Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -18118,7 +18246,7 @@
    "grund": "272 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-11T12:57:22.215Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -18234,7 +18362,7 @@
    "grund": "314 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-17T19:01:19.546Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -18677,7 +18805,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-20T16:01:07.676Z",
-  "zuletztGesehen": "2026-11-27T18:00:55.295Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -18789,7 +18917,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-25T11:01:02.536Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -19291,7 +19419,7 @@
    "grund": "315 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-18T13:01:04.823Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -19407,7 +19535,7 @@
    "grund": "316 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -19796,7 +19924,7 @@
    "grund": "413 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-26T09:01:06.104Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -20195,7 +20323,7 @@
    "grund": "579 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -20366,7 +20494,7 @@
    "grund": "415 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-25T14:01:05.203Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -20697,7 +20825,7 @@
    "grund": "320 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -20857,7 +20985,7 @@
    "grund": "362 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -21072,7 +21200,7 @@
    "grund": "321 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-23T12:00:58.404Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -21629,7 +21757,7 @@
    "grund": "365 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-19T12:00:58.156Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -21800,7 +21928,7 @@
    "grund": "323 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-30T11:01:05.970Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -22081,7 +22209,7 @@
    "grund": "367 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T11:01:04.336Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -22246,7 +22374,7 @@
    "grund": "325 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-30T11:01:05.970Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -22301,7 +22429,7 @@
    "grund": "282 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-18T17:00:58.874Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -22356,7 +22484,7 @@
    "grund": "282 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-11T12:57:22.215Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -22694,7 +22822,7 @@
    "grund": "368 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-20T18:01:16.196Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -22859,7 +22987,7 @@
    "grund": "326 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -23358,7 +23486,7 @@
    "grund": "327 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-20T09:00:57.198Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -23580,7 +23708,7 @@
    "grund": "597 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -23934,7 +24062,7 @@
    "grund": "328 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-05T19:10:02.013Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -24160,7 +24288,7 @@
    "grund": "329 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-23T13:00:59.579Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -24215,7 +24343,7 @@
    "grund": "645 € brutto effektiv, Ziel privat 450 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -24282,7 +24410,7 @@
    "grund": "330 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-25T10:01:05.787Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -24453,7 +24581,7 @@
    "grund": "374 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T17:00:58.874Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -24943,7 +25071,7 @@
    "grund": "609 € brutto effektiv, Ziel privat 420 €"
   },
   "erstGesehen": "2026-11-10T21:00:02.348Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -25004,7 +25132,7 @@
    "grund": "435 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-25T11:01:02.536Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -25219,7 +25347,7 @@
    "grund": "292 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -25384,7 +25512,7 @@
    "grund": "380 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-09T23:34:51.891Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -26031,7 +26159,7 @@
    "grund": "294 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -26086,7 +26214,7 @@
    "grund": "339 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-18T12:00:59.323Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -26507,7 +26635,7 @@
    "grund": "384 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T19:10:02.013Z",
-  "zuletztGesehen": "2026-11-27T18:00:55.295Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -26617,7 +26745,7 @@
    "grund": "385 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-11T22:00:57.797Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -26898,7 +27026,7 @@
    "grund": "342 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-24T11:01:01.720Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -27008,7 +27136,7 @@
    "grund": "344 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-29T10:00:55.854Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -27063,7 +27191,7 @@
    "grund": "344 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-20T09:00:57.198Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -27173,7 +27301,7 @@
    "grund": "345 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-29T11:00:59.777Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -27735,7 +27863,7 @@
    "grund": "348 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-24T03:03:23.249Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -27790,7 +27918,7 @@
    "grund": "454 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-26T10:01:00.996Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -28419,7 +28547,7 @@
    "grund": "352 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-24T03:03:23.249Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -28811,7 +28939,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-11T12:57:22.215Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -28866,7 +28994,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-18T12:00:59.323Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -29083,7 +29211,7 @@
    "grund": "404 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T15:01:02.680Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -29332,6 +29460,58 @@
   ]
  },
  {
+  "id": "lm:13279611",
+  "quelle": "leasingmarkt",
+  "modell": "audi-a3",
+  "titel": "Audi A3 Mild-Hybrid Sportback advanced TFSI 110 kW S tronic Sport-Fahrwerk",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/audi-a3/13279611?adVariant=37247657",
+  "kunden": "beide",
+  "zustand": "neu",
+  "ps": 150,
+  "listenpreis": 46610,
+  "rateBrutto": 332.01,
+  "rateNetto": 279,
+  "laufzeit": 48,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.71,
+  "verfuegbarkeit": "Sofort",
+  "haendler": null,
+  "kosten": null,
+  "ort": null,
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "bewertung": {
+   "effBrutto": 359.09,
+   "effNetto": 301.76,
+   "gkf": 0.77,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 230,
+    "ist": 359.09,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "359 € brutto effektiv, Ziel privat 230 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "neu",
+    "neu": "359.09 €"
+   }
+  ]
+ },
+ {
   "id": "lm:13366251",
   "quelle": "leasingmarkt",
   "modell": "cupra-leon",
@@ -29428,7 +29608,7 @@
    "grund": "406 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-11T22:00:57.797Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -29825,7 +30005,7 @@
    "grund": "410 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-14T14:00:54.648Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -29990,7 +30170,7 @@
    "grund": "410 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-19T17:00:59.078Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -30100,7 +30280,7 @@
    "grund": "316 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-29T21:55:51.300Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -30271,7 +30451,7 @@
    "grund": "476 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-20T14:01:03.525Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -30326,7 +30506,7 @@
    "grund": "413 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-24T11:01:01.720Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -30381,7 +30561,7 @@
    "grund": "318 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -30949,7 +31129,7 @@
    "grund": "322 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T19:10:02.013Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31010,7 +31190,7 @@
    "grund": "322 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-30T14:00:58.786Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31175,7 +31355,7 @@
    "grund": "372 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-30T14:00:58.786Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31562,7 +31742,7 @@
    "grund": "326 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31617,7 +31797,7 @@
    "grund": "326 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-13T15:01:01.534Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31672,7 +31852,7 @@
    "grund": "326 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-13T15:01:01.534Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31727,7 +31907,7 @@
    "grund": "326 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-13T15:01:01.534Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31855,7 +32035,7 @@
    "grund": "376 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-29T21:55:51.300Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -31910,7 +32090,7 @@
    "grund": "426 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-23T18:01:10.213Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -32020,7 +32200,7 @@
    "grund": "428 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-13T15:01:01.534Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -32185,7 +32365,7 @@
    "grund": "380 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-30T14:00:58.786Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -32747,7 +32927,7 @@
    "grund": "383 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-28T09:01:01.022Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -32802,7 +32982,7 @@
    "grund": "333 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-30T06:00:56.930Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -32857,7 +33037,7 @@
    "grund": "434 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-14T06:00:55.718Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -33017,7 +33197,7 @@
    "grund": "435 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-25T16:04:04.663Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -33127,7 +33307,7 @@
    "grund": "436 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T13:01:04.823Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -33736,6 +33916,85 @@
   ]
  },
  {
+  "id": "lm:13170036",
+  "quelle": "leasingmarkt",
+  "modell": "audi-s3",
+  "titel": "Audi S3 Sportback TFSI S tronic",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/audi-s3/13170036?adVariant=40136115",
+  "kunden": "gewerbe",
+  "zustand": "neu",
+  "ps": 333,
+  "listenpreis": 71275,
+  "rateBrutto": 686,
+  "rateNetto": 576.47,
+  "laufzeit": 48,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.96,
+  "verfuegbarkeit": "Sofort",
+  "haendler": null,
+  "kosten": null,
+  "ort": null,
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "pruefung": null,
+  "bewertung": {
+   "effBrutto": 713.08,
+   "effNetto": 599.23,
+   "gkf": 1,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 420,
+    "ist": 713.08,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "713 € brutto effektiv, Ziel privat 420 €"
+  },
+  "erstGesehen": "2026-11-05T19:10:02.013Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "detailGelesen": null,
+  "korrigiert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-05T19:10:02.013Z",
+    "feld": "neu",
+    "neu": "429.35 €"
+   },
+   {
+    "datum": "2026-11-11T11:14:23.101Z",
+    "feld": "preis",
+    "alt": "429.35 €",
+    "neu": "510.92 €"
+   },
+   {
+    "datum": "2026-11-17T16:01:03.304Z",
+    "feld": "preis",
+    "alt": "510.92 €",
+    "neu": "713.08 €"
+   },
+   {
+    "datum": "2026-11-27T18:00:55.295Z",
+    "feld": "status",
+    "alt": "aktiv",
+    "neu": "weg"
+   },
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "status",
+    "alt": "weg",
+    "neu": "aktiv"
+   }
+  ]
+ },
+ {
   "id": "lm:13244474",
   "quelle": "leasingmarkt",
   "modell": "golf-gti",
@@ -33777,7 +34036,7 @@
    "grund": "442 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-29T18:00:56.178Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -34229,7 +34488,7 @@
    "grund": "342 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-30T14:00:58.786Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -34237,6 +34496,58 @@
   "verlauf": [
    {
     "datum": "2026-11-30T14:00:58.786Z",
+    "feld": "neu",
+    "neu": "342.33 €"
+   }
+  ]
+ },
+ {
+  "id": "lm:13121576",
+  "quelle": "leasingmarkt",
+  "modell": "cupra-leon",
+  "titel": "Cupra Leon Sportstourer 1.5 TSI 6-Gang",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/cupra-leon/13121576?adVariant=41333535",
+  "kunden": "beide",
+  "zustand": "neu",
+  "ps": 150,
+  "listenpreis": 49701,
+  "rateBrutto": 299,
+  "rateNetto": 251.26,
+  "laufzeit": 30,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.6,
+  "verfuegbarkeit": "Sofort",
+  "haendler": null,
+  "kosten": null,
+  "ort": null,
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "bewertung": {
+   "effBrutto": 342.33,
+   "effNetto": 287.67,
+   "gkf": 0.69,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 200,
+    "ist": 342.33,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "342 € brutto effektiv, Ziel privat 200 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
     "feld": "neu",
     "neu": "342.33 €"
    }
@@ -34400,7 +34711,7 @@
    "grund": "446 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-29T20:00:53.397Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -34895,7 +35206,7 @@
    "grund": "348 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-20T03:43:30.042Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -35286,7 +35597,7 @@
    "grund": "454 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T17:00:58.874Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -35611,7 +35922,7 @@
    "grund": "457 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-29T20:00:53.397Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -36215,7 +36526,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -36270,7 +36581,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -36325,7 +36636,7 @@
    "grund": "356 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -36545,7 +36856,7 @@
    "grund": "463 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-21T13:42:28.373Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -37070,7 +37381,7 @@
    "grund": "545 € brutto effektiv, Ziel privat 300 €"
   },
   "erstGesehen": "2026-11-20T14:01:03.525Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -37135,6 +37446,58 @@
     "datum": "2026-11-18T09:00:59.917Z",
     "feld": "neu",
     "neu": "419.08 €"
+   }
+  ]
+ },
+ {
+  "id": "lm:13411190",
+  "quelle": "leasingmarkt",
+  "modell": "audi-a3",
+  "titel": "Audi A3 Sportback TFSI e S tronic KAMERA SOUND SYSTEM LED",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/audi-a3/13411190?adVariant=41333214",
+  "kunden": "beide",
+  "zustand": "gebraucht",
+  "ps": 204,
+  "listenpreis": 54495,
+  "rateBrutto": 383,
+  "rateNetto": 321.85,
+  "laufzeit": 36,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.7,
+  "verfuegbarkeit": "Sofort",
+  "haendler": null,
+  "kosten": null,
+  "ort": null,
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "bewertung": {
+   "effBrutto": 419.11,
+   "effNetto": 352.2,
+   "gkf": null,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 230,
+    "ist": 419.11,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "419 € brutto effektiv, Ziel privat 230 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "neu",
+    "neu": "419.11 €"
    }
   ]
  },
@@ -37235,7 +37598,7 @@
    "grund": "366 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -37571,7 +37934,7 @@
    "grund": "422 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-25T15:01:19.155Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -38160,7 +38523,7 @@
    "grund": "485 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T16:01:00.772Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -38221,7 +38584,7 @@
    "grund": "488 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-30T03:42:30.534Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -38398,6 +38761,110 @@
     "datum": "2026-11-17T06:00:55.286Z",
     "feld": "neu",
     "neu": "376.08 €"
+   }
+  ]
+ },
+ {
+  "id": "lm:13362369",
+  "quelle": "leasingmarkt",
+  "modell": "audi-a3",
+  "titel": "Audi A3 Sportback nza S line TFSI e S tronic LED KAMERAS SOUND SYSTEM AHK",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/audi-a3/13362369?adVariant=41333210",
+  "kunden": "beide",
+  "zustand": "gebraucht",
+  "ps": 204,
+  "listenpreis": 57525,
+  "rateBrutto": 398,
+  "rateNetto": 334.45,
+  "laufzeit": 36,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.69,
+  "verfuegbarkeit": "Sofort",
+  "haendler": null,
+  "kosten": null,
+  "ort": null,
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "bewertung": {
+   "effBrutto": 434.11,
+   "effNetto": 364.8,
+   "gkf": null,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 230,
+    "ist": 434.11,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "434 € brutto effektiv, Ziel privat 230 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "neu",
+    "neu": "434.11 €"
+   }
+  ]
+ },
+ {
+  "id": "lm:13379916",
+  "quelle": "leasingmarkt",
+  "modell": "audi-a3",
+  "titel": "Audi A3 Sportback S line TFSI e S tronic SONOS AHK LED KAMERA",
+  "url": "https://www.leasingmarkt.de/leasing/pkw/audi-a3/13379916?adVariant=41333211",
+  "kunden": "beide",
+  "zustand": "gebraucht",
+  "ps": 204,
+  "listenpreis": 60070,
+  "rateBrutto": 398,
+  "rateNetto": 334.45,
+  "laufzeit": 36,
+  "kmJahr": 10000,
+  "einmalBrutto": null,
+  "effektivQuelle": null,
+  "effektivQuelleNetto": false,
+  "lf": 0.66,
+  "verfuegbarkeit": "Sofort",
+  "haendler": null,
+  "kosten": null,
+  "ort": null,
+  "bedingungen": [],
+  "temperatur": null,
+  "veroeffentlicht": null,
+  "status": "aktiv",
+  "bewertung": {
+   "effBrutto": 434.11,
+   "effNetto": 364.8,
+   "gkf": null,
+   "geschaetzt": true,
+   "ziel": {
+    "gruppe": "privat",
+    "wert": 230,
+    "ist": 434.11,
+    "basis": "brutto"
+   },
+   "stufe": "normal",
+   "grund": "434 € brutto effektiv, Ziel privat 230 €"
+  },
+  "erstGesehen": "2026-11-30T16:01:01.917Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
+  "gemeldet": null,
+  "gemeldetWert": null,
+  "verlauf": [
+   {
+    "datum": "2026-11-30T16:01:01.917Z",
+    "feld": "neu",
+    "neu": "434.11 €"
    }
   ]
  },
@@ -38868,7 +39335,7 @@
    "grund": "444 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-25T15:01:19.155Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -39252,7 +39719,7 @@
    "grund": "511 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-30T03:42:30.534Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -39976,7 +40443,7 @@
    "grund": "525 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-05T13:09:48.170Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -40351,7 +40818,7 @@
    "grund": "478 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-27T12:01:00.251Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41001,7 +41468,7 @@
    "grund": "492 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-28T10:00:59.726Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41056,7 +41523,7 @@
    "grund": "428 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-20T14:01:03.525Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41111,7 +41578,7 @@
    "grund": "499 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-27T11:01:09.703Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41383,7 +41850,7 @@
    "grund": "574 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-18T13:01:04.823Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41438,7 +41905,7 @@
    "grund": "576 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-23T15:01:05.214Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41664,7 +42131,7 @@
    "grund": "512 € brutto effektiv, Ziel privat 230 €"
   },
   "erstGesehen": "2026-11-28T10:00:59.726Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -41984,7 +42451,7 @@
    "grund": "600 € brutto effektiv, Ziel privat 260 €"
   },
   "erstGesehen": "2026-11-17T16:01:03.304Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -42620,7 +43087,7 @@
    "grund": "491 € brutto effektiv, Ziel privat 200 €"
   },
   "erstGesehen": "2026-11-20T14:01:03.525Z",
-  "zuletztGesehen": "2026-11-30T15:01:06.760Z",
+  "zuletztGesehen": "2026-11-30T16:01:01.917Z",
   "gemeldet": null,
   "gemeldetWert": null,
   "detailGelesen": null,
@@ -43985,79 +44452,6 @@
    },
    {
     "datum": "2026-11-29T10:00:55.854Z",
-    "feld": "status",
-    "alt": "aktiv",
-    "neu": "weg"
-   }
-  ]
- },
- {
-  "id": "lm:13170036",
-  "quelle": "leasingmarkt",
-  "modell": "audi-s3",
-  "titel": "Audi S3 Sportback TFSI S tronic",
-  "url": "https://www.leasingmarkt.de/leasing/pkw/audi-s3/13170036?adVariant=40136115",
-  "kunden": "gewerbe",
-  "zustand": "neu",
-  "ps": 333,
-  "listenpreis": 71275,
-  "rateBrutto": 686,
-  "rateNetto": 576.47,
-  "laufzeit": 48,
-  "kmJahr": 10000,
-  "einmalBrutto": null,
-  "effektivQuelle": null,
-  "effektivQuelleNetto": false,
-  "lf": 0.96,
-  "verfuegbarkeit": "Sofort",
-  "haendler": null,
-  "kosten": null,
-  "ort": null,
-  "bedingungen": [],
-  "temperatur": null,
-  "veroeffentlicht": null,
-  "status": "weg",
-  "pruefung": null,
-  "bewertung": {
-   "effBrutto": 713.08,
-   "effNetto": 599.23,
-   "gkf": 1,
-   "geschaetzt": true,
-   "ziel": {
-    "gruppe": "privat",
-    "wert": 420,
-    "ist": 713.08,
-    "basis": "brutto"
-   },
-   "stufe": "normal",
-   "grund": "713 € brutto effektiv, Ziel privat 420 €"
-  },
-  "erstGesehen": "2026-11-05T19:10:02.013Z",
-  "zuletztGesehen": "2026-11-27T18:00:55.295Z",
-  "gemeldet": null,
-  "gemeldetWert": null,
-  "detailGelesen": null,
-  "korrigiert": null,
-  "verlauf": [
-   {
-    "datum": "2026-11-05T19:10:02.013Z",
-    "feld": "neu",
-    "neu": "429.35 €"
-   },
-   {
-    "datum": "2026-11-11T11:14:23.101Z",
-    "feld": "preis",
-    "alt": "429.35 €",
-    "neu": "510.92 €"
-   },
-   {
-    "datum": "2026-11-17T16:01:03.304Z",
-    "feld": "preis",
-    "alt": "510.92 €",
-    "neu": "713.08 €"
-   },
-   {
-    "datum": "2026-11-27T18:00:55.295Z",
     "feld": "status",
     "alt": "aktiv",
     "neu": "weg"

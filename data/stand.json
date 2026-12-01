@@ -1,11 +1,11 @@
 {
-  "lauf": "2026-12-01T06:00:59.174Z",
-  "dauerSek": 122,
+  "lauf": "2026-12-01T07:01:00.703Z",
+  "dauerSek": 112,
   "quellen": {
     "leasingmarkt": {
       "ok": true,
       "gesperrt": false,
-      "abfragen": 38,
+      "abfragen": 35,
       "angebote": 198,
       "fehler": []
     },

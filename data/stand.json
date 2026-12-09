@@ -1,12 +1,12 @@
 {
-  "lauf": "2026-12-09T15:01:13.485Z",
-  "dauerSek": 109,
+  "lauf": "2026-12-09T16:01:11.013Z",
+  "dauerSek": 97,
   "quellen": {
     "leasingmarkt": {
       "ok": true,
       "gesperrt": false,
-      "abfragen": 35,
-      "angebote": 184,
+      "abfragen": 34,
+      "angebote": 185,
       "fehler": []
     },
     "mydealz": {
@@ -18,8 +18,6 @@
       "neuestes": "2026-12-08T15:31:51.000Z"
     }
   },
-  "gemeldet": 1,
-  "hinweise": [
-    "Telegram: Token ok, aber keine /start-Nachricht an den Bot gefunden (Bot-ID …3903, 0 ungelesene Nachrichten) – dem Bot /start schreiben"
-  ]
+  "gemeldet": 0,
+  "hinweise": []
 }

@@ -1,12 +1,12 @@
 {
-  "lauf": "2026-12-10T16:01:05.719Z",
-  "dauerSek": 106,
+  "lauf": "2026-12-10T17:01:09.539Z",
+  "dauerSek": 105,
   "quellen": {
     "leasingmarkt": {
       "ok": true,
       "gesperrt": false,
       "abfragen": 35,
-      "angebote": 183,
+      "angebote": 184,
       "fehler": []
     },
     "mydealz": {
@@ -15,11 +15,9 @@
       "abfragen": 1,
       "angebote": 0,
       "fehler": [],
-      "neuestes": "2026-12-10T09:38:06.000Z"
+      "neuestes": "2026-12-10T16:33:56.000Z"
     }
   },
-  "gemeldet": 1,
-  "hinweise": [
-    "Telegram: Fehler beim Senden (Token prüfen)"
-  ]
+  "gemeldet": 0,
+  "hinweise": []
 }

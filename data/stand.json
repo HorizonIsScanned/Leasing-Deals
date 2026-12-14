@@ -1,12 +1,12 @@
 {
-  "lauf": "2026-12-13T22:00:55.811Z",
-  "dauerSek": 98,
+  "lauf": "2026-12-14T06:01:01.901Z",
+  "dauerSek": 95,
   "quellen": {
     "leasingmarkt": {
       "ok": true,
       "gesperrt": false,
-      "abfragen": 33,
-      "angebote": 181,
+      "abfragen": 32,
+      "angebote": 184,
       "fehler": []
     },
     "mydealz": {
@@ -19,5 +19,7 @@
     }
   },
   "gemeldet": 0,
-  "hinweise": []
+  "hinweise": [
+    "mydealz: neuester Deal im Feed ist vom 2026-12-11 – Feed möglicherweise veraltet"
+  ]
 }

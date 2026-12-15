@@ -1,12 +1,12 @@
 {
-  "lauf": "2026-12-15T07:03:36.788Z",
-  "dauerSek": 90,
+  "lauf": "2026-12-15T08:01:00.259Z",
+  "dauerSek": 85,
   "quellen": {
     "leasingmarkt": {
       "ok": true,
       "gesperrt": false,
-      "abfragen": 31,
-      "angebote": 181,
+      "abfragen": 30,
+      "angebote": 179,
       "fehler": []
     },
     "mydealz": {

@@ -1,12 +1,12 @@
 {
-  "lauf": "2026-12-18T14:01:03.409Z",
-  "dauerSek": 113,
+  "lauf": "2026-12-18T15:00:45.527Z",
+  "dauerSek": 102,
   "quellen": {
     "leasingmarkt": {
       "ok": true,
       "gesperrt": false,
       "abfragen": 35,
-      "angebote": 175,
+      "angebote": 167,
       "fehler": []
     },
     "mydealz": {
@@ -18,8 +18,8 @@
       "neuestes": "2026-12-16T14:05:50.000Z"
     }
   },
-  "gemeldet": 2,
+  "gemeldet": 0,
   "hinweise": [
-    "Telegram: Token ok, aber keine /start-Nachricht an den Bot gefunden (Bot-ID …3903, 0 ungelesene Nachrichten) – dem Bot /start schreiben"
+    "mydealz: neuester Deal im Feed ist vom 2026-12-16 – Feed möglicherweise veraltet"
   ]
 }

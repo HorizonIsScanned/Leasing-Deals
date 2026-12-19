@@ -1,13 +1,15 @@
 {
-  "lauf": "2026-12-19T17:00:45.488Z",
-  "dauerSek": 91,
+  "lauf": "2026-12-19T18:00:51.498Z",
+  "dauerSek": 0,
   "quellen": {
     "leasingmarkt": {
-      "ok": true,
-      "gesperrt": false,
-      "abfragen": 30,
-      "angebote": 174,
-      "fehler": []
+      "ok": false,
+      "gesperrt": true,
+      "abfragen": 0,
+      "angebote": 0,
+      "fehler": [
+        "www.leasingmarkt.de blockt automatische Abfragen (HTTP 403)"
+      ]
     },
     "mydealz": {
       "ok": true,
@@ -20,6 +22,7 @@
   },
   "gemeldet": 0,
   "hinweise": [
+    "LeasingMarkt hat automatische Abfragen gesperrt – Quelle in diesem Lauf ausgelassen, keine Umgehung.",
     "mydealz: neuester Deal im Feed ist vom 2026-12-16 – Feed möglicherweise veraltet"
   ]
 }
